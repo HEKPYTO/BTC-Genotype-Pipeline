@@ -76,7 +76,6 @@ The association analysis identifies genetic variants that are significantly skew
 
 #### Volcano Plot
 ![Volcano Plot](volcano_plot_fixed.png)
-*(Place your generated `volcano_plot_fixed.png` here)*
 
 ### Top Associated Variants
 | rsID | Chromosome | Position | Gene Symbol | Adjusted P-Value |
