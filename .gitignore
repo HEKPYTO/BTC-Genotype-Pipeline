@@ -1,0 +1,33 @@
+# --- Data Files (DO NOT UPLOAD LARGE DATA) ---
+*.vcf
+*.gtf
+*.gz
+*.csv
+*.tsv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+.ipynb_checkpoints/
+
+# --- R ---
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+.Rproj.user/
+.RDataTmp
+*-Ex.R
+/session*
+
+# --- System & OS ---
+.DS_Store
+.DS_Store?
+._*
+Thumbtack.db
+desktop.ini
